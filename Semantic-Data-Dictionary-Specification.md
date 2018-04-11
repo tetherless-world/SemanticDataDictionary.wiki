@@ -43,7 +43,6 @@ The Codebook table contains possible values of coded variables and their associa
 For variables with discrete values, when appropriate, we augment each possible value with mappings to corresponding concepts, as shown in the table below.
 
 | Column | Code | Label    | Class  |
-
 |------------ |------------ | -------------| -------------|
 | race | 0  | white                           | chear:White                        |
 | race | 1  | black                           | chear:BlackOrAfricanAmerican       |
@@ -62,7 +61,6 @@ For variables with discrete values, when appropriate, we augment each possible v
 Customized time intervals can be specified in the Timeline sheet, which can be used to annotate the corresponding class and unit related to a given entry, as well start and end times of an event, and a connection to concepts that the entry may be related to. An example timeline is shown below.
 
 | Name | Label | Type | Start | End | Unit | inRelationTo |
-
 |------------ | -------------|------------ |------------ |------------ | -------------| -------------|
 | ??visit1 | Visit 1 | chear:Visit | 4.71| 19.1 | sio:Week | ??conception |
 | ??visit2 | Visit 2 | chear:Visit | 14.9 | 32.1 | sio:Week| ??conception | 
