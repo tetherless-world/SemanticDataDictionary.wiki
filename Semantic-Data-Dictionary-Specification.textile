@@ -1,6 +1,6 @@
 
 The SDD is made up of several tables, including the Dictionary and Code Mapping tables, the Timeline, and the Codebook. 
-
+#### Infosheet
 The Infosheet is used to organize these tables, and contains information about the scientific study, such as the name, identifier, or link to the study description, in addition to the location of the other SDD tables. An example Infosheet template is shown below.
 
 | Attribute        | Value                         |
@@ -12,7 +12,7 @@ The Infosheet is used to organize these tables, and contains information about t
 | Code_Mappings   | http://...                    |
 | Timeline         | http://...                   |
 | Imports          | http://hadatac.org/ont/chear/ |
-
+#### Dictionary Mappings
 The bulk of the annotation is done using the Dictionary Mapping Table, which is used to annotate the columns of a given dataset. The SDD DM Specification is shown below.
 
 | DM Column | Related Property | Description |
@@ -31,3 +31,18 @@ The bulk of the annotation is done using the Dictionary Mapping Table, which is 
 | Unit | _sio:hasUnit_ | Unit of Measure for entry |
 | wasDerivedFrom | _prov:wasDerivedFrom_ | Entity from which the entry was derived |
 | wasGeneratedBy | _prov:wasGeneratedBy_ | Activity from which the entry was produced |
+#### Codebook
+The Codebook table contains possible values of coded variables and their associated labels.
+For variables with discrete values, when appropriate, we augment each possible value with mappings to corresponding concepts, as shown in the table below.
+| Column | Code | Label                           | Class  |
+| race | 0  | white                           | chear:White                        |
+| race | 1  | black                           | chear:BlackOrAfricanAmerican       |
+| race | 2  | other                           | chear:OtherRace                    |
+| edu  | 0  | high school degree or less      | chear:HighSchoolOrLess             |
+| edu  | 1  | technical college or some college | chear:SomeCollege |
+| edu  | 2  | college graduate                | chear:CollegeGraduate              |
+| edu  | 3  | above			                | chear:AdvancedDegree              |
+| smoke | 0  | no smoking in pregnancy         | chear:NonSmoker                    |
+| smoke | 1  | some smoking in pregnancy       | chear:Smoker                      | 
+| insur | 0  | private/hmo/self-pay            | chear:NoPublicInsurance            |
+| insur | 1  | public      					| chear:PublicInsurance           | 
