@@ -1,4 +1,5 @@
-`
+## Role
+<pre>
 chear-kb:child-1 rdf:type chear-kb:child;
     rdf:type sio:Human;
     sio:hasIdentifier chear-kb:id-1 ;
@@ -15,4 +16,4 @@ chear-kb:mother-1	rdf:type	chear-kb:mother;
     rdf:type	sio:Human ;
     sio:hasRole	[	rdf:type	chear:Mother ;
         sio:inRelationTo	chear-kb:child-1 ] .
-`
+<pre>
