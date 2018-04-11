@@ -1,3 +1,32 @@
+### Assertions
+<pre>
+chear-kb:t1weight-1	rdf:type	chear-kb:t1weight ;
+    sio:isAttributeOf	chear-kb:mother-1 ;
+    sio:hasUnit	obo:UO_0000009 ;
+    sio:existsAt	chear-kb:visit1-1 ;
+    sio:hasValue	"63.5029318"^^xsd:float .
+
+chear-kb:race-1	rdf:type	chear-kb:race_cat_new ;
+    sio:isAttributeOf	chear-kb:mother-1 ;
+    rdf:type	chear:White ;
+    rdfs:label	"White"^^xsd:string ;
+    sio:hasValue	"0"^^xsd:integer .
+
+nhanes-kb:ageyr-3	rdf:type	nhanes-kb:ageyr ;
+    sio:isAttributeOf	nhanes-kb:subject-3 ;
+    sio:hasUnit	sio:Year ;
+    rdfs:comment	"Age in years"^^xsd:string ;
+    sio:hasValue	"59"^^xsd:integer .
+
+nhanes-kb:en-ucr-3	rdf:type	nhanes-kb:en-ucr , chebi:16737 .
+
+nhanes-kb:ucr-3	rdf:type	nhanes-kb:ucr ;
+    sio:isAttributeOf	nhanes-kb:en-ucr-3 ;
+    sio:hasUnit	chear:MilligramPerDeciliter ;
+    rdfs:comment	"Creatinine"^^xsd:string ;
+    sio:hasValue	"192.0"^^xsd:float .
+</pre>
+
 ### Role
 <pre>
 chear-kb:child-1	rdf:type	chear-kb:child;
@@ -16,4 +45,5 @@ chear-kb:mother-1	rdf:type	chear-kb:mother;
     rdf:type	sio:Human ;
     sio:hasRole	[	rdf:type	chear:Mother ;
         sio:inRelationTo	chear-kb:child-1 ] .
-<pre>
+</pre>
+
