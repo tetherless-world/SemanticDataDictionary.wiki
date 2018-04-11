@@ -47,3 +47,17 @@ chear-kb:mother-1	rdf:type	chear-kb:mother;
         sio:inRelationTo	chear-kb:child-1 ] .
 </pre>
 
+### Time
+<pre>
+chear-kb:conception-1	rdf:type	chear-kb:conception;
+    rdf:type	chear:Conception ;
+    sio:inRelationTo	chear-kb:child-1 .
+
+chear-kb:visit1-1	rdf:type	chear-kb:visit1 ;
+    rdf:type	chear:Visit ;
+    rdfs:label	"Visit 1"^^xsd:string ;
+    sio:hasStartTime	[ sio:hasValue 4.71 ] ;
+    sio:hasEndTime	[ sio:hasValue 19.1 ] ;
+    sio:hasUnit	sio:Week ;
+    sio:inRelationTo	chear-kb:conception-1 .
+</pre>
