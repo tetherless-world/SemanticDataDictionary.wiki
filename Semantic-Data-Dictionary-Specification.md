@@ -1,3 +1,4 @@
+/***
 \begin{table*}[t]
   \caption{The Semantic Data Dictionary Specification}
   \label{tab:spec}
@@ -24,3 +25,4 @@
   \bottomrule
 \end{tabular}
 \end{table*}
+***/
