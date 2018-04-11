@@ -69,13 +69,13 @@ chear-kb:t1bmi-1 prov:generatedAtTime	"2018-02-13T19:25:55Z"^^xsd:dateTime  ;
     prov:wasDerivedFrom	chear-kb:height-1 .
 
 chear-kb:Concentration-2 prov:generatedAtTime "2018-02-13T19:54:18Z"^^xsd:dateTime  ;
-    prov:wasDerivedFrom chear-kb:Sample_matrix-2 ;
-    prov:wasGeneratedBy chear-kb:run-2 ;
-    sio:inRelationTo chear-kb:Analyte_Code-2 .
+    prov:wasDerivedFrom	chear-kb:Sample_matrix-2 ;
+    prov:wasGeneratedBy	chear-kb:run-2 ;
+    sio:inRelationTo	chear-kb:Analyte_Code-2 .
 
 nhanes-kb:en-ucr-3	prov:generatedAtTime	"2018-02-14T04:24:07Z"^^xsd:dateTime  ;
-    prov:wasDerivedFrom nhanes-kb:urine-sample-3 .
+    prov:wasDerivedFrom	nhanes-kb:urine-sample-3 .
     
 nhanes-kb:urine-sample-3	prov:generatedAtTime	"2018-02-14T04:24:07Z"^^xsd:dateTime  ;
-    prov:wasDerivedFrom nhanes-kb:subject-urine-3 .
+    prov:wasDerivedFrom	nhanes-kb:subject-urine-3 .
 </pre>
