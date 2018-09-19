@@ -36,39 +36,39 @@ The structure of the infosheet has been updated to support Distribution Level Da
 The generated dataset metadata RDF from this example is shown below:
 
 <pre>
-@prefix cheese-kb: <http://idea.rpi.edu/kb/cheese#>.
+@prefix cheese-kb: &lt;http://idea.rpi.edu/kb/cheese#>.
 cheese-kb:head-dataset_metadata { 
-    cheese-kb:nanoPub-dataset_metadata    rdf:type np:Nanopublication ;
+    cheese-kb:nanoPub-dataset_metadata    rdf:type    np:Nanopublication ;
         np:hasAssertion    cheese-kb:assertion-dataset_metadata ;
         np:hasProvenance    cheese-kb:provenance-dataset_metadata ;
         np:hasPublicationInfo    cheese-kb:pubInfo-dataset_metadata .
 }
 cheese-kb:assertion-dataset_metadata {
     cheese-kb:dataset    rdf:type    &lt;http://purl.org/dc/dcmitype/Dataset&gt; ;
-        <http://purl.org/dc/terms/title>    "A Study on Cheese"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/alternative>    "Cheese Study"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/description>    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
-        <http://purl.org/dc/terms/dct/created>    "2018-09-18"^^xsd:date ;
-        <http://purl.org/dc/terms/dct/creator>    "Sabbir Rashid"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/contributor>    "Sabbir's friends"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/publisher>    "Sabbir's Publisher"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/issued>    "2018-09-18"^^xsd:date ;
-        <http://xmlns.com/foaf/0.1/page>    <http://cs.rpi.edu/~rashis2/> ;
-        <http://semanticscience.org/resource/hasIdentifier>    
-            [ rdf:type    <http://semanticscience.org/resource/Identifier> ; 
-            <http://semanticscience.org/resource/hasValue>    "cheese-2018"^^xsd:string ] ;
-        <http://www.w3.org/ns/dcat#keyword>    "cheese","swiss"^^xsd:string,"provolone"^^xsd:string,"american cheese"^^xsd:string,"cheddar"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/license>    "MIT Licence"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/rights>    "Rights Reserved"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/language>    "English"^^xsd:string ;
-        <http://purl.org/dc/terms/dct/format>    "csv"^^xsd:string .
+        &lt;http://purl.org/dc/terms/title&gt;    "A Study on Cheese"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/alternative&gt;    "Cheese Study"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/description&gt;    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/created&gt;    "2018-09-18"^^xsd:date ;
+        &lt;http://purl.org/dc/terms/dct/creator&gt;    "Sabbir Rashid"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/contributor&gt;    "Sabbir's friends"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/publisher&gt;    "Sabbir's Publisher"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/issued&gt;    "2018-09-18"^^xsd:date ;
+        &lt;http://xmlns.com/foaf/0.1/page&gt;    &lt;http://cs.rpi.edu/~rashis2/&gt; ;
+        &lt;http://semanticscience.org/resource/hasIdentifier>    
+            [ rdf:type    &lt;http://semanticscience.org/resource/Identifier&gt; ; 
+            &lt;http://semanticscience.org/resource/hasValue&gt;    "cheese-2018"^^xsd:string ] ;
+        &lt;http://www.w3.org/ns/dcat#keyword&gt;    "cheese","swiss"^^xsd:string,"provolone"^^xsd:string,"american cheese"^^xsd:string,"cheddar"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/license&gt;    "MIT Licence"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/rights&gt;    "Rights Reserved"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/language&gt;    "English"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/dct/format&gt;    "csv"^^xsd:string .
 }
 cheese-kb:provenance-dataset_metadata {
-    cheese-kb:assertion-dataset_metadata    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime .
-    cheese-kb:dataset    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
-        <http://purl.org/pav/version>    "1.0"^^xsd:string .
+    cheese-kb:assertion-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
+    cheese-kb:dataset    <http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
+        &lt;http://purl.org/pav/version&gt;    "1.0"^^xsd:string .
 }
 cheese-kb:pubInfo-dataset_metadata {
-    cheese-kb:nanoPub-dataset_metadata    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime .
+    cheese-kb:nanoPub-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
 }
 </pre>
