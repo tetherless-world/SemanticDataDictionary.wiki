@@ -6,7 +6,7 @@ The structure of the infosheet has been updated to support Distribution Level Da
 
 | Attribute        | Value                         |
 |------------ | -------------|
-|Type,http://purl.org/dc/dcmitype/Dataset|
+|Type|http://purl.org/dc/dcmitype/Dataset|
 |Title|A Study on Cheese|
 |Alternative Title|Cheese Study|
 |Description|"This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."|
@@ -15,7 +15,7 @@ The structure of the infosheet has been updated to support Distribution Level Da
 |Contributors|Sabbir's friends|
 |Publisher|Sabbir's Publisher|
 |Date of Issue|2018-09-18|
-|Link|"http://cs.rpi.edu/~rashis2/"|
+|Link|http://cs.rpi.edu/~rashis2/ont/cheese|
 |Identifier|cheese-2018|
 |Keywords|"cheese,swiss,provolone,american cheese,cheddar"|
 |License|MIT Licence|
