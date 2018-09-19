@@ -49,22 +49,22 @@ An assertion graph is created.
 cheese-kb:assertion-dataset_metadata {
     cheese-kb:dataset    rdf:type    &lt;http://purl.org/dc/dcmitype/Dataset&gt; ;
         &lt;http://purl.org/dc/terms/title&gt;    "A Study on Cheese"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/alternative&gt;    "Cheese Study"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/description&gt;    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/created&gt;    "2018-09-18"^^xsd:date ;
-        &lt;http://purl.org/dc/terms/dct/creator&gt;    "Sabbir Rashid"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/contributor&gt;    "Sabbir's friends"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/publisher&gt;    "Sabbir's Publisher"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/issued&gt;    "2018-09-18"^^xsd:date ;
+        &lt;http://purl.org/dc/terms/alternative&gt;    "Cheese Study"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/description&gt;    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
+        &lt;http://purl.org/dc/terms/created&gt;    "2018-09-18"^^xsd:date ;
+        &lt;http://purl.org/dc/terms/creator&gt;    "Sabbir Rashid"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/contributor&gt;    "Sabbir's friends"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/publisher&gt;    "Sabbir's Publisher"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/issued&gt;    "2018-09-18"^^xsd:date ;
         &lt;http://xmlns.com/foaf/0.1/page&gt;    &lt;http://cs.rpi.edu/~rashis2/&gt; ;
         &lt;http://semanticscience.org/resource/hasIdentifier>    
             [ rdf:type    &lt;http://semanticscience.org/resource/Identifier&gt; ; 
             &lt;http://semanticscience.org/resource/hasValue&gt;    "cheese-2018"^^xsd:string ] ;
         &lt;http://www.w3.org/ns/dcat#keyword&gt;    "cheese","swiss"^^xsd:string,"provolone"^^xsd:string,"american cheese"^^xsd:string,"cheddar"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/license&gt;    "MIT Licence"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/rights&gt;    "Rights Reserved"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/language&gt;    "English"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/dct/format&gt;    "csv"^^xsd:string .
+        &lt;http://purl.org/dc/terms/license&gt;    "MIT Licence"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/rights&gt;    "Rights Reserved"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/language&gt;    "English"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/format&gt;    "csv"^^xsd:string .
 }
 </pre>
 A provenance graph is created.
