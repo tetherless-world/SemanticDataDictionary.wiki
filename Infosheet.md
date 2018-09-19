@@ -1,4 +1,4 @@
-#### Infosheet
+## Infosheet
 
 The Infosheet is used to organize these tables, and contains information about the scientific study, such as the name, identifier, or link to the study description, in addition to the location of the other SDD tables. If the locations of the SDD tables are populated in the Infosheet, they override the locations set in the configuration file.
 ### Example Infosheet table structure
