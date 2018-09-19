@@ -43,6 +43,8 @@ cheese-kb:head-dataset_metadata {
         np:hasProvenance    cheese-kb:provenance-dataset_metadata ;
         np:hasPublicationInfo    cheese-kb:pubInfo-dataset_metadata .
 }
+</pre>
+<pre>
 cheese-kb:assertion-dataset_metadata {
     cheese-kb:dataset    rdf:type    &lt;http://purl.org/dc/dcmitype/Dataset&gt; ;
         &lt;http://purl.org/dc/terms/title&gt;    "A Study on Cheese"^^xsd:string ;
@@ -63,11 +65,15 @@ cheese-kb:assertion-dataset_metadata {
         &lt;http://purl.org/dc/terms/dct/language&gt;    "English"^^xsd:string ;
         &lt;http://purl.org/dc/terms/dct/format&gt;    "csv"^^xsd:string .
 }
+</pre>
+<pre>
 cheese-kb:provenance-dataset_metadata {
     cheese-kb:assertion-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
     cheese-kb:dataset    <http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
         &lt;http://purl.org/pav/version&gt;    "1.0"^^xsd:string .
 }
+</pre>
+<pre>
 cheese-kb:pubInfo-dataset_metadata {
     cheese-kb:nanoPub-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
 }
