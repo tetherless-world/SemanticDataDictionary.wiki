@@ -30,3 +30,43 @@ The structure of the infosheet has been updated to support Distribution Level Da
 | Code Mapping   | http://...                    |
 | Timeline         | http://...                   |
 | Imports          | http://hadatac.org/ont/chear/ |
+
+The generated dataset metadata RDF from this example is shown below:
+
+<pre>
+@prefix cheese-kb: <http://idea.rpi.edu/kb/cheese#>.
+cheese-kb:head-dataset_metadata { 
+    cheese-kb:nanoPub-dataset_metadata    rdf:type np:Nanopublication ;
+        np:hasAssertion    cheese-kb:assertion-dataset_metadata ;
+        np:hasProvenance    cheese-kb:provenance-dataset_metadata ;
+        np:hasPublicationInfo    cheese-kb:pubInfo-dataset_metadata .
+}
+cheese-kb:assertion-dataset_metadata {
+    cheese-kb:dataset    rdf:type    <http://purl.org/dc/dcmitype/Dataset> ;
+        <http://purl.org/dc/terms/title>    "A Study on Cheese"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/alternative>    "Cheese Study"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/description>    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
+        <http://purl.org/dc/terms/dct/created>    "2018-09-18"^^xsd:date ;
+        <http://purl.org/dc/terms/dct/creator>    "Sabbir Rashid"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/contributor>    "Sabbir's friends"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/publisher>    "Sabbir's Publisher"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/issued>    "2018-09-18"^^xsd:date ;
+        <http://xmlns.com/foaf/0.1/page>    <http://cs.rpi.edu/~rashis2/> ;
+        <http://semanticscience.org/resource/hasIdentifier>    
+            [ rdf:type    <http://semanticscience.org/resource/Identifier> ; 
+            <http://semanticscience.org/resource/hasValue>    "cheese-2018"^^xsd:string ] ;
+        <http://www.w3.org/ns/dcat#keyword>    "cheese","swiss"^^xsd:string,"provolone"^^xsd:string,"american cheese"^^xsd:string,"cheddar"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/license>    "MIT Licence"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/rights>    "Rights Reserved"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/language>    "English"^^xsd:string ;
+        <http://purl.org/dc/terms/dct/format>    "csv"^^xsd:string .
+}
+cheese-kb:provenance-dataset_metadata {
+    cheese-kb:assertion-dataset_metadata    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime .
+    cheese-kb:dataset    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
+        <http://purl.org/pav/version>    "1.0"^^xsd:string .
+}
+cheese-kb:pubInfo-dataset_metadata {
+    cheese-kb:nanoPub-dataset_metadata    <http://www.w3.org/ns/prov#generatedAtTime>    "2018-09-18T18:46:28Z"^^xsd:dateTime .
+}
+</pre>
