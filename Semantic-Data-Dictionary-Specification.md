@@ -1,20 +1,5 @@
 The SDD is made up of several tables, including the Dictionary and Code Mapping tables, the Timeline, and the Codebook. 
 
-#### Infosheet
-
-The Infosheet is used to organize these tables, and contains information about the scientific study, such as the name, identifier, or link to the study description, in addition to the location of the other SDD tables. An example Infosheet template is shown below.
-
-| Attribute        | Value                         |
-|------------ | -------------|
-| Study_Name      | Example Study                 |
-| Study_ID        | 1                       |
-| Study_Link      | http://...                    |
-| Dictionary_Mappings | http://...                    |
-| Codebook         | http://...                    |
-| Code_Mappings   | http://...                    |
-| Timeline         | http://...                   |
-| Imports          | http://hadatac.org/ont/chear/ |
-
 #### Dictionary Mappings
 
 The bulk of the annotation is done using the Dictionary Mapping Table, which is used to annotate the columns of a given dataset. The SDD DM Specification is shown below.
