@@ -3,7 +3,7 @@ An example configuration file is shown below
 <pre>
 [Prefixes]
 # Specify a file with the prefixes for existing ontologies used in your translation
-prefixes = Cheese/config/prefixes.txt
+<b>prefixes = Cheese/config/prefixes.txt</b>
 # Specify the base uri to be associated with all triples minted by the script
 base_uri = cheese-kb
 
