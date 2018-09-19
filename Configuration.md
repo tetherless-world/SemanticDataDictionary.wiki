@@ -1,30 +1,31 @@
 An example configuration file is shown below
 
 <pre>
-[Prefixes]
+<b>[Prefixes]</b>
 # Specify a file with the prefixes for existing ontologies used in your translation
 <b>prefixes = Cheese/config/prefixes.txt</b>
 # Specify the base uri to be associated with all triples minted by the script
-base_uri = cheese-kb
+<b>base_uri = cheese-kb</b>
 
-[Source Files]
+<b>[Source Files]</b>
 # Specify the location of the Dictionary Mapping file
-dictionary = Cheese/cheeseDM.csv
+<b>dictionary = Cheese/cheeseDM.csv</b>
 # Specify the location of the Codebook file
-codebook = Cheese/cheeseCB.csv
+<b>codebook = Cheese/cheeseCB.csv</b>
 # Specify the location of the Code Mapping file
-code_mappings = code_mappings.csv
+<b>code_mappings = code_mappings.csv</b>
 # Specify the location of the Data file
-data_file = Cheese/cheese.csv
+<b>data_file = Cheese/cheese.csv</b>
 # Specify the location of the Properties customization file
-properties = Cheese/cheeseProperties.csv
+<b>properties = Cheese/cheeseProperties.csv</b>
 # Specify the location of the Infosheet file
-infosheet = Cheese/cheeseInfosheet.csv
-[Output Files]
+<b>infosheet = Cheese/cheeseInfosheet.csv</b>
+
+<b>[Output Files]</b>
 # Specify the location where the output RDF will be written to
-out_file = Cheese/output/cheese-kg.trig
+<b>out_file = Cheese/output/cheese-kg.trig</b>
 # Specify the location where the output SPARQL query will be written to
-query_file = Cheese/output/cheeseQ
+<b>query_file = Cheese/output/cheeseQ</b>
 # Specify the location where the output SWRL model will be written to
-swrl_file = Cheese/output/cheeseSQRL
+<b>swrl_file = Cheese/output/cheeseSQRL</b>
 </pre>
