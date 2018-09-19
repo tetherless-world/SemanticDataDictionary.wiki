@@ -34,7 +34,7 @@ The structure of the infosheet has been updated to support Distribution Level Da
 ### Example Generated Dataset Metadata
 
 The generated dataset metadata RDF from this example is shown below:
-
+A header for the nanopub is created.
 <pre>
 @prefix cheese-kb: &lt;http://idea.rpi.edu/kb/cheese#>.
 cheese-kb:head-dataset_metadata { 
@@ -44,6 +44,7 @@ cheese-kb:head-dataset_metadata {
         np:hasPublicationInfo    cheese-kb:pubInfo-dataset_metadata .
 }
 </pre>
+An assertion graph is created.
 <pre>
 cheese-kb:assertion-dataset_metadata {
     cheese-kb:dataset    rdf:type    &lt;http://purl.org/dc/dcmitype/Dataset&gt; ;
@@ -66,13 +67,15 @@ cheese-kb:assertion-dataset_metadata {
         &lt;http://purl.org/dc/terms/dct/format&gt;    "csv"^^xsd:string .
 }
 </pre>
+A provenance graph is created.
 <pre>
 cheese-kb:provenance-dataset_metadata {
     cheese-kb:assertion-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
-    cheese-kb:dataset    <http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
+    cheese-kb:dataset    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
         &lt;http://purl.org/pav/version&gt;    "1.0"^^xsd:string .
 }
 </pre>
+A publication information graph is created.
 <pre>
 cheese-kb:pubInfo-dataset_metadata {
     cheese-kb:nanoPub-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
