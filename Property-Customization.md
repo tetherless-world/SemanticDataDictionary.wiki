@@ -1,4 +1,4 @@
-#### Customization of properties used in generating KG
+## Customization of properties used in generating KG
 
 By specifying the associated properties with certain columns of the Dictionary Mapping Table, the properties used in generating the knowledge graph can be customized.
 
