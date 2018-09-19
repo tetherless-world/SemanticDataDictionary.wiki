@@ -44,7 +44,7 @@ cheese-kb:head-dataset_metadata {
         np:hasPublicationInfo    cheese-kb:pubInfo-dataset_metadata .
 }
 cheese-kb:assertion-dataset_metadata {
-    cheese-kb:dataset    rdf:type    <http://purl.org/dc/dcmitype/Dataset> ;
+    cheese-kb:dataset    rdf:type    \<http://purl.org/dc/dcmitype/Dataset\> ;
         <http://purl.org/dc/terms/title>    "A Study on Cheese"^^xsd:string ;
         <http://purl.org/dc/terms/dct/alternative>    "Cheese Study"^^xsd:string ;
         <http://purl.org/dc/terms/dct/description>    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
