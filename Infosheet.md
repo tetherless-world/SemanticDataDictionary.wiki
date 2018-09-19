@@ -1,7 +1,7 @@
 #### Infosheet
 
-The Infosheet is used to organize these tables, and contains information about the scientific study, such as the name, identifier, or link to the study description, in addition to the location of the other SDD tables. 
-
+The Infosheet is used to organize these tables, and contains information about the scientific study, such as the name, identifier, or link to the study description, in addition to the location of the other SDD tables. If the locations of the SDD tables are populated in the Infosheet, they override the locations set in the configuration file.
+### Example Infosheet table structure
 The structure of the infosheet has been updated to support Distribution Level Dataset Descriptions from the HCLS Standards (https://www.w3.org/TR/hcls-dataset/). An example of an infosheet is shown below.
 
 | Attribute        | Value                         |
@@ -30,6 +30,8 @@ The structure of the infosheet has been updated to support Distribution Level Da
 | Code Mapping   | http://...                    |
 | Timeline         | http://...                   |
 | Imports          | http://hadatac.org/ont/chear/ |
+
+### Example Generated Dataset Metadata
 
 The generated dataset metadata RDF from this example is shown below:
 
