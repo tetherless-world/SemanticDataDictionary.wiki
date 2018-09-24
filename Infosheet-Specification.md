@@ -51,11 +51,6 @@ cheese-kb:assertion-dataset_metadata {
         &lt;http://purl.org/dc/terms/title&gt;    "A Study on Cheese"^^xsd:string ;
         &lt;http://purl.org/dc/terms/alternative&gt;    "Cheese Study"^^xsd:string ;
         &lt;http://purl.org/dc/terms/description&gt;    "This dataset describes the properties of cheese. Most of them included are very tasty, though some are quite smelly."^^xsd:string ;
-        &lt;http://purl.org/dc/terms/created&gt;    "2018-09-18"^^xsd:date ;
-        &lt;http://purl.org/dc/terms/creator&gt;    "Sabbir Rashid"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/contributor&gt;    "Sabbir's friends"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/publisher&gt;    "Sabbir's Publisher"^^xsd:string ;
-        &lt;http://purl.org/dc/terms/issued&gt;    "2018-09-18"^^xsd:date ;
         &lt;http://xmlns.com/foaf/0.1/page&gt;    &lt;http://cs.rpi.edu/~rashis2/&gt; ;
         &lt;http://semanticscience.org/resource/hasIdentifier>    
             [ rdf:type    &lt;http://semanticscience.org/resource/Identifier&gt; ; 
@@ -72,6 +67,11 @@ A provenance graph is created.
 cheese-kb:provenance-dataset_metadata {
     cheese-kb:assertion-dataset_metadata    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime .
     cheese-kb:dataset    &lt;http://www.w3.org/ns/prov#generatedAtTime&gt;    "2018-09-18T18:46:28Z"^^xsd:dateTime  ;
+        &lt;http://purl.org/dc/terms/created&gt;    "2018-09-18"^^xsd:date ;
+        &lt;http://purl.org/dc/terms/creator&gt;    "Sabbir Rashid"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/contributor&gt;    "Sabbir's friends"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/publisher&gt;    "Sabbir's Publisher"^^xsd:string ;
+        &lt;http://purl.org/dc/terms/issued&gt;    "2018-09-18"^^xsd:date ;
         &lt;http://purl.org/pav/version&gt;    "1.0"^^xsd:string .
 }
 </pre>
